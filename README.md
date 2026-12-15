@@ -10,6 +10,16 @@ Each write-up covers the **objective**, my **methodology**, **key findings** and
 
 ## 📂 Index
 
+### Cyber Security 101
+
+#### 01 · Start Your Cyber Security Journey
+
+| # | Room | Topics | Write-up |
+|---|---|---|---|
+| 1 | Offensive Security Intro | Offensive vs defensive security, ethical hacking, web directory enumeration with Gobuster, detection in web logs | [Read](cyber-security-101/01-start-your-cyber-security-journey/offensive-security-intro/README.md) |
+| 2 | Defensive Security Intro | _coming soon_ | |
+| 3 | Search Skills | _coming soon_ | |
+
 ### SOC Level 1
 
 #### 01 · Blue Team Introduction
