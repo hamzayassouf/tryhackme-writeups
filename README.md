@@ -17,7 +17,7 @@ Each write-up covers the **objective**, my **methodology**, **key findings** and
 | # | Room | Topics | Write-up |
 |---|---|---|---|
 | 1 | Offensive Security Intro | Offensive vs defensive security, ethical hacking, web directory enumeration with Gobuster, detection in web logs | [Read](cyber-security-101/01-start-your-cyber-security-journey/offensive-security-intro/README.md) |
-| 2 | Defensive Security Intro | _coming soon_ | |
+| 2 | Defensive Security Intro | Blue Team fundamentals, SOC, threat intelligence, DFIR, malware analysis, SIEM alert triage and escalation | [Read](cyber-security-101/01-start-your-cyber-security-journey/defensive-security-intro/README.md) |
 | 3 | Search Skills | _coming soon_ | |
 
 ### SOC Level 1
